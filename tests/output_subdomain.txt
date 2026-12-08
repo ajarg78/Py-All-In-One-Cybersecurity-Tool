@@ -1,0 +1,11 @@
+[>] Subdomain for instagram.com
+blog.instagram.com -> 57.144.176.141
+api.instagram.com -> 157.240.7.52
+m.instagram.com -> 157.240.7.174
+www.instagram.com -> 157.240.7.174
+secure.instagram.com -> 157.240.7.17
+admin.instagram.com -> 157.240.7.29
+auth.instagram.com -> 57.144.176.192
+help.instagram.com -> 157.240.7.174
+gateway.instagram.com -> 157.240.7.2
+survey.instagram.com -> 157.240.7.52

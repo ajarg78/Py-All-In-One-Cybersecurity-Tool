@@ -1,0 +1,98 @@
+{
+    "nmap": {
+        "command_line": "nmap -oX - -p 1-1024 -sS -sV 192.168.1.2",
+        "scaninfo": {
+            "tcp": {
+                "method": "syn",
+                "services": "1-1024"
+            }
+        },
+        "scanstats": {
+            "timestr": "Tue Sep 16 20:44:09 2025",
+            "elapsed": "8.66",
+            "uphosts": "1",
+            "downhosts": "0",
+            "totalhosts": "1"
+        }
+    },
+    "scan": {
+        "192.168.1.2": {
+            "hostnames": [
+                {
+                    "name": "",
+                    "type": ""
+                }
+            ],
+            "addresses": {
+                "ipv4": "192.168.1.2"
+            },
+            "vendor": {},
+            "status": {
+                "state": "up",
+                "reason": "localhost-response"
+            },
+            "tcp": {
+                "135": {
+                    "state": "open",
+                    "reason": "syn-ack",
+                    "name": "msrpc",
+                    "product": "Microsoft Windows RPC",
+                    "version": "",
+                    "extrainfo": "",
+                    "conf": "10",
+                    "cpe": "cpe:/o:microsoft:windows"
+                },
+                "137": {
+                    "state": "filtered",
+                    "reason": "no-response",
+                    "name": "netbios-ns",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "conf": "3",
+                    "cpe": ""
+                },
+                "139": {
+                    "state": "open",
+                    "reason": "syn-ack",
+                    "name": "netbios-ssn",
+                    "product": "Microsoft Windows netbios-ssn",
+                    "version": "",
+                    "extrainfo": "",
+                    "conf": "10",
+                    "cpe": "cpe:/o:microsoft:windows"
+                },
+                "445": {
+                    "state": "open",
+                    "reason": "syn-ack",
+                    "name": "microsoft-ds",
+                    "product": "",
+                    "version": "",
+                    "extrainfo": "",
+                    "conf": "3",
+                    "cpe": ""
+                },
+                "902": {
+                    "state": "open",
+                    "reason": "syn-ack",
+                    "name": "vmware-auth",
+                    "product": "VMware Authentication Daemon",
+                    "version": "1.10",
+                    "extrainfo": "Uses VNC, SOAP",
+                    "conf": "10",
+                    "cpe": ""
+                },
+                "912": {
+                    "state": "open",
+                    "reason": "syn-ack",
+                    "name": "vmware-auth",
+                    "product": "VMware Authentication Daemon",
+                    "version": "1.0",
+                    "extrainfo": "Uses VNC, SOAP",
+                    "conf": "10",
+                    "cpe": ""
+                }
+            }
+        }
+    }
+}
